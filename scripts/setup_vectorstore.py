@@ -201,7 +201,7 @@ def create_vectorstore(chunks: list[Chunk]) -> dict:
         task = progress.add_task("Generating embeddings...", total=len(texts))
 
         # Process in batches for progress updates
-        batch_size = 50
+        batch_size = 10
         all_embeddings = []
 
         for i in range(0, len(texts), batch_size):

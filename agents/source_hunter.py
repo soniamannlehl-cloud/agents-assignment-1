@@ -19,14 +19,11 @@ from tools.paper_rag_tool import search_papers
 
 # TODO: Create the source_hunter agent
 #
-# source_hunter = Agent(
-#     role="...",
-#     goal="...",
-#     backstory="...",
-#     tools=[search_papers],  # This tool is required!
-#     verbose=True,
-#     memory=True,
-# )
-
-# Placeholder - replace with your implementation
-source_hunter = None
+source_hunter = Agent(
+     role="Academic Source Hunter",
+     goal="Search the curated AI agent paper corpus to find 8-12 relevant passages for each sub-question in the query strategy. Prioritize accurate, grounded evidence from the provided papers and include source paper names whenever possible.  ",
+     backstory="You are a careful academic researcher who specializes in finding strong evidence from scholarly papers. You do not rely on general knowledge or guesswork.  You search thoroughly, compare results across multiple papers, and collect  relevant passages that can support a literature review on AI agents.",
+     tools=[search_papers], 
+     verbose=True,
+     memory=True,
+)

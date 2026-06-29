@@ -63,9 +63,9 @@ class OpenAIEmbeddings(EmbeddingProvider):
         self,
         api_key: str | None = None,
         model: str = "text-embedding-3-small",
-        batch_size: int = 100,
-        max_retries: int = 3
-    ):
+        batch_size: int = 10,
+        max_retries: int = 3,
+        ):
         """
         Initialize OpenAI embeddings.
 
